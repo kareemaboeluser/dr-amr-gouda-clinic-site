@@ -5,3 +5,5 @@
 .g-kicker{letter-spacing:normal!important}
 .g-cap{letter-spacing:normal!important}
 .g-foot{letter-spacing:normal!important}
+/* qa-typo: Arabic labels never take letter-spacing */
+dt{letter-spacing:normal!important}
